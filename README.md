@@ -70,25 +70,25 @@ In-memory H2 database with:
 ## 🖥 Application Screenshots
 
 ### Home
-![Home](screenshots/home.png)
+![Home](src/screenshots/home.png)
 
 ### Products
-![Products](screenshots/products.png)
+![Products](src/screenshots/products.png)
 
 ### Product Details
-![Product Details](screenshots/productdetails.png)
+![Product Details](src/screenshots/productdetails.png)
 
 ### Cart
-![Cart](screenshots/cart.png)
+![Cart](src/screenshots/cart.png)
 
 ### Login
-![Login](screenshots/login.png)
+![Login](src/screenshots/login.png)
 
 ### Admin - Products
-![Admin Products](screenshots/adminproducts.png)
+![Admin Products](src/screenshots/adminproducts.png)
 
 ### Admin - Orders
-![Admin Orders](screenshots/adminorders.png)
+![Admin Orders](src/screenshots/adminorders.png)
 
 ---
 
